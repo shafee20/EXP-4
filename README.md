@@ -54,28 +54,28 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 ### Half wave rectifier without filter
 
 <img width="1123" height="585" alt="Screenshot 2026-11-21 124556" src="https://github.com/user-attachments/assets/7d8887d2-b6b6-4ecc-ba18-3f232648ae71" />
-
+<img width="1599" height="438" alt="WhatsApp Image 2026-12-05 at 10 19 42 PM" src="https://github.com/user-attachments/assets/ff234e9b-b9e0-43d5-b839-73e6ce29630e" />
 
 **Figure 1:** Half wave rectifier without filter
 
 ### Half wave rectifier with filter
 
 <img width="1310" height="832" alt="Screenshot 2026-11-21 131850" src="https://github.com/user-attachments/assets/6f0b2060-0b6d-485f-ad1c-ec9386be0a89" />
-
+<img width="1600" height="496" alt="WhatsApp Image 2026-12-05 at 10 19 43 PM" src="https://github.com/user-attachments/assets/5e002776-9825-4394-a57e-01bd1e522d31" />
 
 **Figure 2:** Half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter
 
 <img width="987" height="726" alt="Screenshot 2026-11-21 152839" src="https://github.com/user-attachments/assets/4306bb99-a29a-4b93-aa18-f05a29b92b65" />
-
+<img width="1600" height="515" alt="WhatsApp Image 2026-12-05 at 7 32 45 PM" src="https://github.com/user-attachments/assets/5e124801-5185-44ae-8fa8-118370f4e898" />
 
 **Figure 3:** Full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter
 
 <img width="1052" height="681" alt="Screenshot 2026-11-21 180444" src="https://github.com/user-attachments/assets/82dcc44a-d0cf-4f63-9c74-b9bbbcaf5823" />
-
+<img width="1599" height="689" alt="WhatsApp Image 2026-12-05 at 7 32 45 PM (1)" src="https://github.com/user-attachments/assets/e1db56dd-6a53-4774-acff-6bc145d6c60b" />
 
 **Figure 4:** Full wave bridge rectifier with filter
 
